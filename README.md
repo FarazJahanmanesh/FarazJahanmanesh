@@ -2,7 +2,7 @@
  
 I'm **Faraz Jahanmanesh**, a passionate **Software Engineer** with experience in **Full-Stack Development** and a strong focus on backend technologies. I enjoy designing and optimizing scalable services, implementing clean architecture, and working with modern web technologies.  
  
-- 🎓 **B.Sc. in Computer Science** - Azad University, Tehran (2021 - 2025)
+- 🎓 **Bachelor of Computer Engineering** - Azad University, Tehran (2021 - 2025)
 - 🎓 **Master's Degree of Computer Systems Architecture** - Azad University, Tehran (2026 – Present)
 - 💻 Currently working as a Backend Developer at **Ozone** 
 - 🚀 Experienced in **.NET Core, Angular, SQL Server, Microservices, RabbitMQ, Redis, and more**
